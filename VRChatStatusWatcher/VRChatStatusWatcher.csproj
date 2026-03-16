@@ -1,0 +1,26 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<!-- Target .NET 10 for Windows -->
+		<TargetFramework>net10.0-windows</TargetFramework>
+
+		<!-- Needed for Windows toast APIs -->
+		<UseWindowsForms>false</UseWindowsForms>
+
+		<!-- Set Supported OS version to something <= your Windows version -->
+		<SupportedOSPlatformVersion>7.0</SupportedOSPlatformVersion>
+
+		<UseWindowsForms>true</UseWindowsForms>
+		<!-- Optional: single-file publish defaults -->
+		<PublishSingleFile>true</PublishSingleFile>
+		<SelfContained>true</SelfContained>
+		<RuntimeIdentifier>win-x64</RuntimeIdentifier>
+		<OutputType>Exe</OutputType>
+	</PropertyGroup>
+
+	<ItemGroup>
+	  <PackageReference Include="Microsoft.Toolkit.Uwp.Notifications" Version="7.1.2" />
+	  <PackageReference Include="Notifications.Wpf" Version="0.1.1" />
+	</ItemGroup>
+
+</Project>
